@@ -1,0 +1,17 @@
+.about {
+  padding: var(--spacing-lg) 0;
+  background-color: var(--background-color);
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.content p {
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,46 @@
+.container {
+  padding: var(--spacing-lg) 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.savedNotice {
+  margin-bottom: var(--spacing-sm);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-align: right;
+  font-style: italic;
+}
+
+.statusMessage {
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-md);
+  text-align: center;
+  font-weight: 500;
+}
+
+.success {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.error {
+  background-color: var(--error-bg);
+  color: var(--error-text);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.form {
+  background-color: white;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.submitBtn {
+  width: 100%;
+  margin-top: var(--spacing-sm);
+}
